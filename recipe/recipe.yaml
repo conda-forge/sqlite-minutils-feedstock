@@ -1,14 +1,14 @@
 context:
   name: sqlite-minutils
-  version: "4.0.3"
+  version: "4.0.4"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: c3fc6d20f86b2cd0071eaa9e356024ef83aba3ce9d9606e50c4ab255c3279a71
+  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
+  sha256: 1399ab80fae9670a28c99ec777acd7308c1bdf5f06eb42a02f29839ba80231fc
 
 build:
   number: 0
