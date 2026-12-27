@@ -1,5 +1,5 @@
 context:
-  version: "4.0.10"
+  version: "4.0.11"
 
 package:
   name: sqlite-minutils
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sqlite-minutils/sqlite_minutils-${{ version }}.tar.gz
-  sha256: 2ff0639207c86f172ba2276ea909f977ba862bd3c4a8109de483008247a59ce1
+  sha256: b3c2dd66fe551269ef39c5388c391beeb375d1893474aed9d941ba7989fa15eb
 
 build:
   number: 0
